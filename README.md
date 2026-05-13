@@ -1,0 +1,2 @@
+# kannada-ocr-
+kannada charecterssegmentation
